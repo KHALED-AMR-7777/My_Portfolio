@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khaled Amr · Front-End Developer</title>
+<meta name="description" content="Khaled Amr is a computer science student at Cairo University who builds front-end web interfaces with HTML, CSS, JavaScript and Tailwind.">
+<meta name="theme-color" content="#FBF9F4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312110E'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23FBF9F4' text-anchor='middle'%3EKA%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Khaled Amr · Front-End Developer">
+<meta property="og:description" content="Computer science student at Cairo University building front-end web interfaces.">
+<meta property="og:type" content="website">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('ka-theme');
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+      var lang = localStorage.getItem('ka-lang');
+      if (lang === 'ar') {
+        document.documentElement.setAttribute('lang', 'ar');
+        document.documentElement.setAttribute('dir', 'rtl');
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#work" data-i18n="skip">Skip to work</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Khaled Amr, back to top">
+      <span class="brand-mark">KA</span>
+      <span class="brand-name">Khaled Amr</span>
+    </a>
+    <div class="header-right">
+      <nav class="nav" aria-label="Sections">
+        <a href="#work" data-i18n="nav.work">Work</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <button class="ctl" id="lang-toggle" type="button" aria-label="Switch language to Arabic">ع</button>
+        <button class="ctl" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="ico-moon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg class="ico-sun" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Giza, Egypt · Open to internships</span></p>
+        <h1 data-i18n-html="hero.title">I turn designs into<br><em>working front ends.</em></h1>
+        <p class="lede" data-i18n="hero.lede">
+          Second-year computer science student at Cairo University. I build interfaces with
+          HTML, CSS, JavaScript and Tailwind, and I'm working my way toward full stack.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work" data-i18n="hero.ctaWork">See my work</a>
+          <a class="btn btn-ghost" href="mailto:khaledamrsaker@gmail.com" data-i18n="hero.ctaEmail">Email me</a>
+          <a class="btn btn-ghost" id="cv-link" href="assets/Khaled_CV.pdf" download data-i18n="hero.ctaCv">Download CV</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="At a glance">
+        <div class="card-row">
+          <span class="card-label" data-i18n="card.studying">Studying</span>
+          <span class="card-value" data-i18n="card.studyingValue">Computer Science, Cairo University</span>
+        </div>
+        <div class="card-row">
+          <span class="card-label" data-i18n="card.focus">Focus</span>
+          <span class="card-value" data-i18n="card.focusValue">Front-end development</span>
+        </div>
+        <div class="card-row">
+          <span class="card-label" data-i18n="card.now">Right now</span>
+          <span class="card-value" data-i18n="card.nowValue">C++ fundamentals, then a full-stack project</span>
+        </div>
+        <div class="card-row">
+          <span class="card-label" data-i18n="card.also">Also</span>
+          <span class="card-value" data-i18n="card.alsoValue">Vice Head, Front-End Committee at MSP</span>
+        </div>
+        <div class="card-foot">
+          <a href="https://github.com/KHALED-AMR-7777" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/khaledamrsakr" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:khaledamrsaker@gmail.com">Email</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num">01</span>
+        <h2 data-i18n="work.title">Selected work</h2>
+        <p class="section-note" data-i18n="work.note">Projects from coursework, student activities and practice. Every link here opens something real.</p>
+      </div>
+
+      <ol class="project-list">
+
+        <li class="project">
+          <div class="project-main">
+            <div class="project-top">
+              <h3>Tabibak</h3>
+              <span class="badge badge-live" data-i18n="p1.badge">Live demo</span>
+            </div>
+            <figure class="project-shot">
+              <img src="assets/tabibak.png" alt="Tabibak home page: Arabic headline, search bar, and specialty filters" width="1440" height="600">
+            </figure>
+            <p class="project-desc" data-i18n="p1.desc">
+              A doctor directory and booking front end, built as an MSP committee task. Doctors
+              listed by specialty, profile pages with fees and working hours, a booking flow,
+              and register/login with duplicate-email checks. Arabic-first with full RTL support.
+              Booking runs on dummy data, with no backend behind it yet.
+            </p>
+            <ul class="tags">
+              <li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>RTL</li>
+            </ul>
+            <div class="project-links">
+              <a class="link-arrow" href="https://msp-gamma.vercel.app/students/khalidAmr/Tasks/Tabibak/index.html" target="_blank" rel="noopener" data-i18n="p1.linkDemo">Open live demo</a>
+              <a class="link-quiet" href="https://github.com/amrahmed25/msp/tree/main/students/khalidAmr/Tasks/Tabibak" target="_blank" rel="noopener" data-i18n="p1.linkSource">Source</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project">
+          <div class="project-main">
+            <div class="project-top">
+              <h3>Vole Machine Simulator</h3>
+              <span class="badge" data-i18n="p2.badge">Team project</span>
+            </div>
+            <p class="project-desc" data-i18n="p2.desc">
+              A C++ simulator for the Vole machine: it loads machine-language programs into
+              memory, runs them instruction by instruction, and shows registers and memory as
+              they change. Built with Qt for the interface.
+            </p>
+            <ul class="tags">
+              <li>C++</li><li>Qt</li><li>OOP</li>
+            </ul>
+            <div class="project-links">
+              <a class="link-arrow" href="https://github.com/KHALED-AMR-7777/vole-machine-simulator-cpp" target="_blank" rel="noopener" data-i18n="p2.link">View source</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="project">
+          <div class="project-main">
+            <div class="project-top">
+              <h3>Board Games Framework</h3>
+              <span class="badge" data-i18n="p3.badge">Coursework</span>
+            </div>
+            <p class="project-desc" data-i18n="p3.desc">
+              An object-oriented C++ framework with separate Board, Player, UI and GameEngine
+              layers, with several board games built on top of the same engine. Written for the
+              CS213 object-oriented programming course at FCAI.
+            </p>
+            <ul class="tags">
+              <li>C++</li><li>OOP</li><li>Design</li>
+            </ul>
+            <p class="project-meta" data-i18n="p3.note">Repository is private. Happy to walk through the code if it helps.</p>
+          </div>
+        </li>
+
+        <li class="project">
+          <div class="project-main">
+            <div class="project-top">
+              <h3>Image Processing Project</h3>
+              <span class="badge" data-i18n="p4.badge">Team of four</span>
+            </div>
+            <p class="project-desc" data-i18n="p4.desc">
+              A C++ image editor with sixteen filters and an interactive menu. I implemented
+              four of the sixteen filters and worked on the menu flow.
+            </p>
+            <ul class="tags">
+              <li>C++</li><li>Image processing</li>
+            </ul>
+            <p class="project-meta" data-i18n="p3.note">Repository is private. Happy to walk through the code if it helps.</p>
+          </div>
+        </li>
+
+        <li class="project">
+          <div class="project-main">
+            <div class="project-top">
+              <h3>Practice repository</h3>
+              <span class="badge" data-i18n="p5.badge">Ongoing</span>
+            </div>
+            <p class="project-desc" data-i18n="p5.desc">
+              Small C++ and Python programs I write while working through the programming
+              roadmap: problem solving, data structures and object-oriented practice.
+            </p>
+            <ul class="tags">
+              <li>C++</li><li>Python</li><li>Problem solving</li>
+            </ul>
+            <div class="project-links">
+              <a class="link-arrow" href="https://github.com/KHALED-AMR-7777/My_Profile" target="_blank" rel="noopener" data-i18n="p2.link">View source</a>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" class="section section-tint">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-num">02</span>
+        <h2 data-i18n="skills.title">What I work with</h2>
+        <p class="section-note" data-i18n="skills.note">Honest levels: what I use comfortably, and what I'm still learning.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-col">
+          <h3 data-i18n="skills.langs">Languages</h3>
+          <ul class="skill-list">
+            <li><span>C++</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>JavaScript</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>Python</span><span class="level" data-i18n="level.basics">Basics</span></li>
+            <li><span>SQL</span><span class="level" data-i18n="level.basics">Basics</span></li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3 data-i18n="skills.front">Front end</h3>
+          <ul class="skill-list">
+            <li><span>HTML5</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>CSS3</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>Tailwind CSS</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>React</span><span class="level" data-i18n="level.learning">Learning</span></li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3 data-i18n="skills.tools">Tools</h3>
+          <ul class="skill-list">
+            <li><span>Git &amp; GitHub</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>VS Code</span><span class="level level-solid" data-i18n="level.comfortable">Comfortable</span></li>
+            <li><span>Qt</span><span class="level" data-i18n="level.usedin">Used in projects</span></li>
+            <li><span>Vercel</span><span class="level" data-i18n="level.deploying">Deploying</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="section-head section-head-tight">
+          <span class="section-num">03</span>
+          <h2 data-i18n="about.title">About</h2>
+        </div>
+        <p data-i18n="about.p1">
+          I'm Khaled, a second-year computer science student at the Faculty of Computers and
+          Artificial Intelligence, Cairo University. Most of what I know I picked up by building:
+          a doctor-booking site for my student activity, a couple of C++ projects for coursework,
+          and a lot of small programs on the side.
+        </p>
+        <p data-i18n="about.p2">
+          Front-end is the part I enjoy most: taking a layout and getting the spacing, the
+          responsive behaviour and the small interactions right. Right now I'm finishing the
+          fundamentals of a programming roadmap I follow, then I want to build one complete
+          full-stack project with a real API and database behind it.
+        </p>
+        <p data-i18n="about.p3">
+          Outside class I'm on the tech team at E-Club and Vice Head of the front-end committee
+          at MSP, where I help other students get their projects shipped.
+        </p>
+      </div>
+
+      <div class="about-side">
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-year" data-i18n="tl.since">Since 2024</span>
+            <span class="tl-title" data-i18n="tl.bsc">BSc Computer Science</span>
+            <span class="tl-sub" data-i18n="tl.bscSub">Cairo University, FCAI</span>
+          </div>
+          <div class="tl-item">
+            <span class="tl-year">2026</span>
+            <span class="tl-title" data-i18n="tl.vice">Vice Head, Front-End Committee</span>
+            <span class="tl-sub" data-i18n="tl.viceSub">MSP student activity</span>
+          </div>
+          <div class="tl-item">
+            <span class="tl-year">2026</span>
+            <span class="tl-title" data-i18n="tl.tech">Tech team member</span>
+            <span class="tl-sub" data-i18n="tl.techSub">E-Club student activity</span>
+          </div>
+          <div class="tl-item">
+            <span class="tl-year">2026</span>
+            <span class="tl-title" data-i18n="tl.road">Programming roadmap</span>
+            <span class="tl-sub" data-i18n="tl.roadSub">Courses 1–7, Mohamed Abu-Hadhoud</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-dark">
+    <div class="wrap contact-wrap">
+      <span class="section-num light">04</span>
+      <h2 class="contact-title" data-i18n="contact.title">Let's build something.</h2>
+      <p class="contact-note" data-i18n="contact.note">
+        I'm looking for a front-end or full-stack internship where I can work on real
+        interfaces with people who care about the details.
+      </p>
+      <a class="contact-mail" href="mailto:khaledamrsaker@gmail.com">khaledamrsaker@gmail.com</a>
+      <div class="contact-links">
+        <a href="https://github.com/KHALED-AMR-7777" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/khaledamrsakr" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="contact-side">
+        <div class="cs-row"><span class="cs-label" data-i18n="contact.based">Based in</span><span class="cs-value" data-i18n="contact.basedValue">Giza, Egypt · GMT+2</span></div>
+        <div class="cs-row"><span class="cs-label" data-i18n="contact.open">Open to</span><span class="cs-value" data-i18n="contact.openValue">Front-end and full-stack internships</span></div>
+        <div class="cs-row"><span class="cs-label" data-i18n="contact.langs">Languages</span><span class="cs-value" data-i18n="contact.langsValue">Arabic (native), English (working)</span></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <span data-i18n="footer.left">© <span id="year">2026</span> Khaled Amr Mohamed Mahmoud</span>
+    <span data-i18n="footer.right">Hand-coded, no templates.</span>
+  </div>
+</footer>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
