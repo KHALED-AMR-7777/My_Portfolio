@@ -37,7 +37,7 @@ And while actively training for the **ICPC** (Competitive Programming) using C++
 
 </div>
 
-# Khaled Amr — portfolio site
+# portfolio site 🌐
 
 Live site: **https://khaled-amr.vercel.app**
 
